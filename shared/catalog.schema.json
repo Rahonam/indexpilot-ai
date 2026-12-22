@@ -1,0 +1,150 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://indexpilot.ai/catalogs/workbench/v1/catalog.json",
+  "title": "IndexPilot AI — A2UI v1.0 Governed Component Catalog",
+  "description": "Single source of truth defining the approved A2UI v1.0 message envelopes, governed shadcn/ui component catalog, and declared agent functions for IndexPilot AI.",
+  "version": "1.0",
+  "mimeType": "application/a2ui+json",
+  "catalogId": "https://indexpilot.ai/catalogs/workbench/v1/catalog.json",
+  "allowedComponents": [
+    "SurfaceGrid",
+    "StepProgress",
+    "RiskMetricStrip",
+    "MetricCard",
+    "ComplianceChecklist",
+    "AllocationChart",
+    "RebalanceDiffTable",
+    "DivisorAdjustmentCard",
+    "MethodologySliderForm",
+    "ApprovalBanner"
+  ],
+  "agentFunctions": [
+    {
+      "name": "auto_trim_to_cap",
+      "description": "Iteratively trim single-stock and sector cap breaches pro-rata back inside methodology limits."
+    },
+    {
+      "name": "simulate_rebalance",
+      "description": "Recalculate additions, deletions, weight deltas (bps), and one-way turnover for given rule parameters."
+    },
+    {
+      "name": "preview_corporate_action",
+      "description": "Compute index divisor adjustment and verify index-level continuity for a corporate action event."
+    },
+    {
+      "name": "apply_corporate_action",
+      "description": "Commit a previewed corporate action adjustment to the working basket and queue committee sign-off."
+    },
+    {
+      "name": "submit_approval_decision",
+      "description": "Record a timestamped Approve/Reject human-in-the-loop governance decision in session state."
+    },
+    {
+      "name": "generate_commentary",
+      "description": "Draft an executive committee summary strictly from computed audit, concentration, turnover, and divisor metrics."
+    },
+    {
+      "name": "run_prompt",
+      "description": "Route a natural-language analyst command to a governed backend action with strict schema validation."
+    },
+    {
+      "name": "reset_session",
+      "description": "Restore the working basket and methodology parameters back to the baseline dataset."
+    }
+  ],
+  "type": "object",
+  "required": ["version", "type", "surfaceId"],
+  "properties": {
+    "version": { "const": "1.0" },
+    "catalogId": { "type": "string", "minLength": 1 },
+    "surfaceId": { "type": "string", "minLength": 1 },
+    "type": {
+      "enum": [
+        "createSurface",
+        "updateComponents",
+        "updateDataModel",
+        "deleteSurface"
+      ]
+    },
+    "rootComponentId": { "type": "string" },
+    "components": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/ComponentNode" }
+    },
+    "dataModel": { "type": "object" },
+    "updates": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/DataModelUpdate" }
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "type": { "const": "createSurface" } } },
+      "then": { "required": ["catalogId"] }
+    },
+    {
+      "if": { "properties": { "type": { "const": "updateComponents" } } },
+      "then": { "required": ["components"] }
+    },
+    {
+      "if": { "properties": { "type": { "const": "updateDataModel" } } },
+      "then": { "required": ["updates"] }
+    }
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "PathBinding": {
+      "type": "object",
+      "required": ["@path"],
+      "properties": {
+        "@path": {
+          "type": "string",
+          "pattern": "^/"
+        }
+      },
+      "additionalProperties": false
+    },
+    "DataModelUpdate": {
+      "type": "object",
+      "required": ["path", "value"],
+      "properties": {
+        "path": { "type": "string", "pattern": "^/" },
+        "value": {
+          "description": "JSON value to set at path. Explicit null deletes the key per A2UI v1.0 semantics."
+        }
+      },
+      "additionalProperties": false
+    },
+    "ComponentNode": {
+      "type": "object",
+      "required": ["id", "component"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "component": {
+          "enum": [
+            "SurfaceGrid",
+            "StepProgress",
+            "RiskMetricStrip",
+            "MetricCard",
+            "ComplianceChecklist",
+            "AllocationChart",
+            "RebalanceDiffTable",
+            "DivisorAdjustmentCard",
+            "MethodologySliderForm",
+            "ApprovalBanner"
+          ]
+        },
+        "@catalogId": { "type": "string" },
+        "children": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "props": {
+          "type": "object",
+          "default": {}
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

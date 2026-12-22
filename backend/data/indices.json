@@ -1,0 +1,675 @@
+{
+  "indices": [
+    {
+      "id": "apex-india-largecap-30",
+      "name": "Apex India LargeCap 30",
+      "description": "Flagship synthetic large-cap Indian equity benchmark (30 constituents) seeded with intentional single-stock and sector cap breaches for demo audits.",
+      "currency": "INR",
+      "as_of_date": "2026-12-18",
+      "index_level": 24250.75,
+      "divisor": 363.623808,
+      "total_free_float_mcap_cr": 8818150.05,
+      "methodology": {
+        "name": "SEBI-Style 10/25 Diversified",
+        "max_stock_weight": 10.0,
+        "max_sector_weight": 25.0,
+        "min_market_cap_cr": 150000.0,
+        "rebalance_frequency": "Quarterly",
+        "add_buffer_pct": 15.0
+      },
+      "constituents": [
+        {
+          "ticker": "HDFCBANK",
+          "name": "HDFC Bank Ltd",
+          "sector": "Financials",
+          "weight": 12.4,
+          "price": 1745.0,
+          "float_shares_mn": 6266.1926,
+          "market_cap_cr": 1330000,
+          "free_float_mcap_cr": 1093450.61
+        },
+        {
+          "ticker": "RELIANCE",
+          "name": "Reliance Industries Ltd",
+          "sector": "Energy",
+          "weight": 9.6,
+          "price": 1290.0,
+          "float_shares_mn": 6562.3442,
+          "market_cap_cr": 1745000,
+          "free_float_mcap_cr": 846542.4
+        },
+        {
+          "ticker": "ICICIBANK",
+          "name": "ICICI Bank Ltd",
+          "sector": "Financials",
+          "weight": 8.2,
+          "price": 1310.0,
+          "float_shares_mn": 5519.758,
+          "market_cap_cr": 922000,
+          "free_float_mcap_cr": 723088.3
+        },
+        {
+          "ticker": "INFY",
+          "name": "Infosys Ltd",
+          "sector": "IT Services",
+          "weight": 6.4,
+          "price": 1895.0,
+          "float_shares_mn": 2978.1615,
+          "market_cap_cr": 786000,
+          "free_float_mcap_cr": 564361.6
+        },
+        {
+          "ticker": "TCS",
+          "name": "Tata Consultancy Services Ltd",
+          "sector": "IT Services",
+          "weight": 5.8,
+          "price": 4120.0,
+          "float_shares_mn": 1241.39,
+          "market_cap_cr": 1490000,
+          "free_float_mcap_cr": 511452.68
+        },
+        {
+          "ticker": "ITC",
+          "name": "ITC Ltd",
+          "sector": "Consumer Staples",
+          "weight": 4.3,
+          "price": 478.0,
+          "float_shares_mn": 7932.6454,
+          "market_cap_cr": 598000,
+          "free_float_mcap_cr": 379180.45
+        },
+        {
+          "ticker": "LT",
+          "name": "Larsen & Toubro Ltd",
+          "sector": "Industrials",
+          "weight": 4.1,
+          "price": 3680.0,
+          "float_shares_mn": 982.4569,
+          "market_cap_cr": 506000,
+          "free_float_mcap_cr": 361544.14
+        },
+        {
+          "ticker": "BHARTIARTL",
+          "name": "Bharti Airtel Ltd",
+          "sector": "Telecom",
+          "weight": 3.9,
+          "price": 1610.0,
+          "float_shares_mn": 2136.0736,
+          "market_cap_cr": 965000,
+          "free_float_mcap_cr": 343907.85
+        },
+        {
+          "ticker": "AXISBANK",
+          "name": "Axis Bank Ltd",
+          "sector": "Financials",
+          "weight": 3.6,
+          "price": 1185.0,
+          "float_shares_mn": 2678.9316,
+          "market_cap_cr": 366000,
+          "free_float_mcap_cr": 317453.39
+        },
+        {
+          "ticker": "KOTAKBANK",
+          "name": "Kotak Mahindra Bank Ltd",
+          "sector": "Financials",
+          "weight": 3.4,
+          "price": 1790.0,
+          "float_shares_mn": 1674.9559,
+          "market_cap_cr": 355000,
+          "free_float_mcap_cr": 299817.11
+        },
+        {
+          "ticker": "SBIN",
+          "name": "State Bank of India",
+          "sector": "Financials",
+          "weight": 2.9,
+          "price": 845.0,
+          "float_shares_mn": 3026.3473,
+          "market_cap_cr": 754000,
+          "free_float_mcap_cr": 255726.35
+        },
+        {
+          "ticker": "HINDUNILVR",
+          "name": "Hindustan Unilever Ltd",
+          "sector": "Consumer Staples",
+          "weight": 2.6,
+          "price": 2410.0,
+          "float_shares_mn": 951.3357,
+          "market_cap_cr": 566000,
+          "free_float_mcap_cr": 229271.9
+        },
+        {
+          "ticker": "BAJFINANCE",
+          "name": "Bajaj Finance Ltd",
+          "sector": "Financials",
+          "weight": 2.3,
+          "price": 7050.0,
+          "float_shares_mn": 287.6843,
+          "market_cap_cr": 436000,
+          "free_float_mcap_cr": 202817.43
+        },
+        {
+          "ticker": "M&M",
+          "name": "Mahindra & Mahindra Ltd",
+          "sector": "Consumer Discretionary",
+          "weight": 2.4,
+          "price": 2980.0,
+          "float_shares_mn": 710.1866,
+          "market_cap_cr": 370000,
+          "free_float_mcap_cr": 211635.61
+        },
+        {
+          "ticker": "SUNPHARMA",
+          "name": "Sun Pharmaceutical Industries",
+          "sector": "Healthcare",
+          "weight": 2.2,
+          "price": 1825.0,
+          "float_shares_mn": 1063.0099,
+          "market_cap_cr": 438000,
+          "free_float_mcap_cr": 193999.31
+        },
+        {
+          "ticker": "MARUTI",
+          "name": "Maruti Suzuki India Ltd",
+          "sector": "Consumer Discretionary",
+          "weight": 2.0,
+          "price": 11420.0,
+          "float_shares_mn": 154.4335,
+          "market_cap_cr": 359000,
+          "free_float_mcap_cr": 176363.06
+        },
+        {
+          "ticker": "HCLTECH",
+          "name": "HCL Technologies Ltd",
+          "sector": "IT Services",
+          "weight": 1.9,
+          "price": 1840.0,
+          "float_shares_mn": 910.5698,
+          "market_cap_cr": 499000,
+          "free_float_mcap_cr": 167544.84
+        },
+        {
+          "ticker": "NTPC",
+          "name": "NTPC Ltd",
+          "sector": "Utilities",
+          "weight": 1.85,
+          "price": 362.0,
+          "float_shares_mn": 4506.5131,
+          "market_cap_cr": 351000,
+          "free_float_mcap_cr": 163135.77
+        },
+        {
+          "ticker": "TATAMOTORS",
+          "name": "Tata Motors Ltd",
+          "sector": "Consumer Discretionary",
+          "weight": 1.8,
+          "price": 792.0,
+          "float_shares_mn": 2004.125,
+          "market_cap_cr": 291000,
+          "free_float_mcap_cr": 158726.7
+        },
+        {
+          "ticker": "ULTRACEMCO",
+          "name": "UltraTech Cement Ltd",
+          "sector": "Materials",
+          "weight": 1.75,
+          "price": 11350.0,
+          "float_shares_mn": 135.9627,
+          "market_cap_cr": 327000,
+          "free_float_mcap_cr": 154317.66
+        },
+        {
+          "ticker": "POWERGRID",
+          "name": "Power Grid Corp of India",
+          "sector": "Utilities",
+          "weight": 1.65,
+          "price": 324.0,
+          "float_shares_mn": 4490.7245,
+          "market_cap_cr": 301000,
+          "free_float_mcap_cr": 145499.47
+        },
+        {
+          "ticker": "ONGC",
+          "name": "Oil & Natural Gas Corp",
+          "sector": "Energy",
+          "weight": 1.6,
+          "price": 256.0,
+          "float_shares_mn": 5511.3438,
+          "market_cap_cr": 322000,
+          "free_float_mcap_cr": 141090.4
+        },
+        {
+          "ticker": "ASIANPAINT",
+          "name": "Asian Paints Ltd",
+          "sector": "Materials",
+          "weight": 1.55,
+          "price": 2430.0,
+          "float_shares_mn": 562.4746,
+          "market_cap_cr": 233000,
+          "free_float_mcap_cr": 136681.33
+        },
+        {
+          "ticker": "TITAN",
+          "name": "Titan Company Ltd",
+          "sector": "Consumer Discretionary",
+          "weight": 1.5,
+          "price": 3420.0,
+          "float_shares_mn": 386.761,
+          "market_cap_cr": 303000,
+          "free_float_mcap_cr": 132272.26
+        },
+        {
+          "ticker": "WIPRO",
+          "name": "Wipro Ltd",
+          "sector": "IT Services",
+          "weight": 1.45,
+          "price": 305.0,
+          "float_shares_mn": 4192.2352,
+          "market_cap_cr": 319000,
+          "free_float_mcap_cr": 127863.17
+        },
+        {
+          "ticker": "COALINDIA",
+          "name": "Coal India Ltd",
+          "sector": "Energy",
+          "weight": 1.4,
+          "price": 412.0,
+          "float_shares_mn": 2996.4587,
+          "market_cap_cr": 254000,
+          "free_float_mcap_cr": 123454.1
+        },
+        {
+          "ticker": "NESTLEIND",
+          "name": "Nestle India Ltd",
+          "sector": "Consumer Staples",
+          "weight": 1.35,
+          "price": 2240.0,
+          "float_shares_mn": 531.451,
+          "market_cap_cr": 216000,
+          "free_float_mcap_cr": 119045.02
+        },
+        {
+          "ticker": "DRREDDY",
+          "name": "Dr. Reddy's Laboratories",
+          "sector": "Healthcare",
+          "weight": 1.3,
+          "price": 1265.0,
+          "float_shares_mn": 906.213,
+          "market_cap_cr": 105000,
+          "free_float_mcap_cr": 114635.94
+        },
+        {
+          "ticker": "JSWSTEEL",
+          "name": "JSW Steel Ltd",
+          "sector": "Materials",
+          "weight": 1.25,
+          "price": 965.0,
+          "float_shares_mn": 1142.2474,
+          "market_cap_cr": 236000,
+          "free_float_mcap_cr": 110226.87
+        },
+        {
+          "ticker": "ADANIENT",
+          "name": "Adani Enterprises Ltd",
+          "sector": "Industrials",
+          "weight": 3.55,
+          "price": 2520.0,
+          "float_shares_mn": 1242.2394,
+          "market_cap_cr": 290000,
+          "free_float_mcap_cr": 313044.33
+        }
+      ],
+      "candidate_pool": [
+        {
+          "ticker": "TRENT",
+          "name": "Trent Ltd",
+          "sector": "Consumer Discretionary",
+          "price": 6890.0,
+          "float_shares_mn": 182.0,
+          "market_cap_cr": 245000.0,
+          "free_float_mcap_cr": 125398.0
+        },
+        {
+          "ticker": "BEL",
+          "name": "Bharat Electronics Ltd",
+          "sector": "Industrials",
+          "price": 298.0,
+          "float_shares_mn": 3570.0,
+          "market_cap_cr": 218000.0,
+          "free_float_mcap_cr": 106386.0
+        },
+        {
+          "ticker": "INDUSINDBK",
+          "name": "IndusInd Bank Ltd",
+          "sector": "Financials",
+          "price": 985.0,
+          "float_shares_mn": 650.0,
+          "market_cap_cr": 76800.0,
+          "free_float_mcap_cr": 64025.0
+        }
+      ]
+    },
+    {
+      "id": "thematic-tech-15",
+      "name": "Thematic Tech 15",
+      "description": "High-conviction Indian digital & technology basket (15 constituents) demonstrating thematic single-stock and sector capping pressures.",
+      "currency": "INR",
+      "as_of_date": "2026-12-18",
+      "index_level": 18420.3,
+      "divisor": 154.188583,
+      "total_free_float_mcap_cr": 2840199.96,
+      "methodology": {
+        "name": "Thematic 12/35 Cap",
+        "max_stock_weight": 12.0,
+        "max_sector_weight": 35.0,
+        "min_market_cap_cr": 40000.0,
+        "rebalance_frequency": "Semi-Annual",
+        "add_buffer_pct": 10.0
+      },
+      "constituents": [
+        {
+          "ticker": "INFY",
+          "name": "Infosys Ltd",
+          "sector": "IT Services",
+          "weight": 14.5,
+          "price": 1895.0,
+          "float_shares_mn": 2173.2401,
+          "market_cap_cr": 786000,
+          "free_float_mcap_cr": 411829.0
+        },
+        {
+          "ticker": "TCS",
+          "name": "Tata Consultancy Services Ltd",
+          "sector": "IT Services",
+          "weight": 11.8,
+          "price": 4120.0,
+          "float_shares_mn": 813.4553,
+          "market_cap_cr": 1490000,
+          "free_float_mcap_cr": 335143.58
+        },
+        {
+          "ticker": "HCLTECH",
+          "name": "HCL Technologies Ltd",
+          "sector": "IT Services",
+          "weight": 9.2,
+          "price": 1840.0,
+          "float_shares_mn": 1420.1,
+          "market_cap_cr": 499000,
+          "free_float_mcap_cr": 261298.4
+        },
+        {
+          "ticker": "WIPRO",
+          "name": "Wipro Ltd",
+          "sector": "IT Services",
+          "weight": 7.4,
+          "price": 305.0,
+          "float_shares_mn": 6890.977,
+          "market_cap_cr": 319000,
+          "free_float_mcap_cr": 210174.8
+        },
+        {
+          "ticker": "TECHM",
+          "name": "Tech Mahindra Ltd",
+          "sector": "IT Services",
+          "weight": 6.1,
+          "price": 1710.0,
+          "float_shares_mn": 1013.1708,
+          "market_cap_cr": 167000,
+          "free_float_mcap_cr": 173252.21
+        },
+        {
+          "ticker": "BHARTIARTL",
+          "name": "Bharti Airtel Ltd",
+          "sector": "Telecom",
+          "weight": 8.8,
+          "price": 1610.0,
+          "float_shares_mn": 1552.4075,
+          "market_cap_cr": 965000,
+          "free_float_mcap_cr": 249937.61
+        },
+        {
+          "ticker": "PERSISTENT",
+          "name": "Persistent Systems Ltd",
+          "sector": "Software & SaaS",
+          "weight": 6.3,
+          "price": 5890.0,
+          "float_shares_mn": 303.7905,
+          "market_cap_cr": 91000,
+          "free_float_mcap_cr": 178932.6
+        },
+        {
+          "ticker": "LTIM",
+          "name": "LTIMindtree Ltd",
+          "sector": "Software & SaaS",
+          "weight": 5.9,
+          "price": 6120.0,
+          "float_shares_mn": 273.8101,
+          "market_cap_cr": 181000,
+          "free_float_mcap_cr": 167571.78
+        },
+        {
+          "ticker": "COFORGE",
+          "name": "Coforge Ltd",
+          "sector": "Software & SaaS",
+          "weight": 5.1,
+          "price": 8450.0,
+          "float_shares_mn": 171.4204,
+          "market_cap_cr": 56000,
+          "free_float_mcap_cr": 144850.24
+        },
+        {
+          "ticker": "DIXON",
+          "name": "Dixon Technologies Ltd",
+          "sector": "Electronics Mfg",
+          "weight": 5.4,
+          "price": 15900.0,
+          "float_shares_mn": 96.4596,
+          "market_cap_cr": 95000,
+          "free_float_mcap_cr": 153370.76
+        },
+        {
+          "ticker": "ETERNAL",
+          "name": "Zomato / Eternal Ltd",
+          "sector": "Consumer Tech",
+          "weight": 5.6,
+          "price": 276.0,
+          "float_shares_mn": 5762.7246,
+          "market_cap_cr": 265000,
+          "free_float_mcap_cr": 159051.2
+        },
+        {
+          "ticker": "NAUKRI",
+          "name": "Info Edge (India) Ltd",
+          "sector": "Consumer Tech",
+          "weight": 4.1,
+          "price": 8120.0,
+          "float_shares_mn": 143.4091,
+          "market_cap_cr": 105000,
+          "free_float_mcap_cr": 116448.19
+        },
+        {
+          "ticker": "MPHASIS",
+          "name": "Mphasis Ltd",
+          "sector": "Software & SaaS",
+          "weight": 3.6,
+          "price": 2940.0,
+          "float_shares_mn": 347.7796,
+          "market_cap_cr": 55000,
+          "free_float_mcap_cr": 102247.2
+        },
+        {
+          "ticker": "TATACOMM",
+          "name": "Tata Communications Ltd",
+          "sector": "Telecom",
+          "weight": 3.3,
+          "price": 1785.0,
+          "float_shares_mn": 525.079,
+          "market_cap_cr": 51000,
+          "free_float_mcap_cr": 93726.6
+        },
+        {
+          "ticker": "KPITTECH",
+          "name": "KPIT Technologies Ltd",
+          "sector": "Electronics Mfg",
+          "weight": 2.9,
+          "price": 1420.0,
+          "float_shares_mn": 580.0408,
+          "market_cap_cr": 39000,
+          "free_float_mcap_cr": 82365.79
+        }
+      ],
+      "candidate_pool": [
+        {
+          "ticker": "TATAELXSI",
+          "name": "Tata Elxsi Ltd",
+          "sector": "Software & SaaS",
+          "price": 6980.0,
+          "float_shares_mn": 34.5,
+          "market_cap_cr": 43500.0,
+          "free_float_mcap_cr": 24081.0
+        }
+      ]
+    },
+    {
+      "id": "balanced-dividend-12",
+      "name": "Balanced Dividend 12",
+      "description": "Diversified high-dividend basket (12 constituents) compliant with all single-stock (10%) and sector (25%) limits.",
+      "currency": "INR",
+      "as_of_date": "2026-12-18",
+      "index_level": 12680.5,
+      "divisor": 316.411025,
+      "total_free_float_mcap_cr": 4012250.0,
+      "methodology": {
+        "name": "Equal-Tilted 10/25",
+        "max_stock_weight": 10.0,
+        "max_sector_weight": 25.0,
+        "min_market_cap_cr": 100000.0,
+        "rebalance_frequency": "Quarterly",
+        "add_buffer_pct": 15.0
+      },
+      "constituents": [
+        {
+          "ticker": "ITC",
+          "name": "ITC Ltd",
+          "sector": "Consumer Staples",
+          "weight": 9.6,
+          "price": 478.0,
+          "float_shares_mn": 8058.0753,
+          "market_cap_cr": 598000,
+          "free_float_mcap_cr": 385176.0
+        },
+        {
+          "ticker": "COALINDIA",
+          "name": "Coal India Ltd",
+          "sector": "Energy",
+          "weight": 9.2,
+          "price": 412.0,
+          "float_shares_mn": 8959.3932,
+          "market_cap_cr": 254000,
+          "free_float_mcap_cr": 369127.0
+        },
+        {
+          "ticker": "NTPC",
+          "name": "NTPC Ltd",
+          "sector": "Utilities",
+          "weight": 9.0,
+          "price": 362.0,
+          "float_shares_mn": 9975.2072,
+          "market_cap_cr": 351000,
+          "free_float_mcap_cr": 361102.5
+        },
+        {
+          "ticker": "POWERGRID",
+          "name": "Power Grid Corp of India",
+          "sector": "Utilities",
+          "weight": 8.8,
+          "price": 324.0,
+          "float_shares_mn": 10897.4691,
+          "market_cap_cr": 301000,
+          "free_float_mcap_cr": 353078.0
+        },
+        {
+          "ticker": "ONGC",
+          "name": "Oil & Natural Gas Corp",
+          "sector": "Energy",
+          "weight": 8.6,
+          "price": 256.0,
+          "float_shares_mn": 13478.6523,
+          "market_cap_cr": 322000,
+          "free_float_mcap_cr": 345053.5
+        },
+        {
+          "ticker": "TCS",
+          "name": "Tata Consultancy Services Ltd",
+          "sector": "IT Services",
+          "weight": 8.5,
+          "price": 4120.0,
+          "float_shares_mn": 827.77,
+          "market_cap_cr": 1490000,
+          "free_float_mcap_cr": 341041.24
+        },
+        {
+          "ticker": "INFY",
+          "name": "Infosys Ltd",
+          "sector": "IT Services",
+          "weight": 8.2,
+          "price": 1895.0,
+          "float_shares_mn": 1736.1715,
+          "market_cap_cr": 786000,
+          "free_float_mcap_cr": 329004.5
+        },
+        {
+          "ticker": "HDFCBANK",
+          "name": "HDFC Bank Ltd",
+          "sector": "Financials",
+          "weight": 8.1,
+          "price": 1745.0,
+          "float_shares_mn": 1862.4198,
+          "market_cap_cr": 1330000,
+          "free_float_mcap_cr": 324992.26
+        },
+        {
+          "ticker": "SBIN",
+          "name": "State Bank of India",
+          "sector": "Financials",
+          "weight": 7.8,
+          "price": 845.0,
+          "float_shares_mn": 3703.6154,
+          "market_cap_cr": 754000,
+          "free_float_mcap_cr": 312955.5
+        },
+        {
+          "ticker": "HINDUNILVR",
+          "name": "Hindustan Unilever Ltd",
+          "sector": "Consumer Staples",
+          "weight": 7.6,
+          "price": 2410.0,
+          "float_shares_mn": 1265.2739,
+          "market_cap_cr": 566000,
+          "free_float_mcap_cr": 304931.01
+        },
+        {
+          "ticker": "SUNPHARMA",
+          "name": "Sun Pharmaceutical Industries",
+          "sector": "Healthcare",
+          "weight": 7.4,
+          "price": 1825.0,
+          "float_shares_mn": 1626.8849,
+          "market_cap_cr": 438000,
+          "free_float_mcap_cr": 296906.49
+        },
+        {
+          "ticker": "DRREDDY",
+          "name": "Dr. Reddy's Laboratories",
+          "sector": "Healthcare",
+          "weight": 7.2,
+          "price": 1265.0,
+          "float_shares_mn": 2283.6522,
+          "market_cap_cr": 105000,
+          "free_float_mcap_cr": 288882.0
+        }
+      ],
+      "candidate_pool": []
+    }
+  ]
+}

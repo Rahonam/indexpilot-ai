@@ -1,0 +1,125 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 0 0% 100%;
+  --foreground: 222.2 84% 4.9%;
+  --muted: 210 40% 96.1%;
+  --muted-foreground: 215.4 16.3% 46.9%;
+  --accent: 199 89% 48%;
+  --accent-foreground: 0 0% 100%;
+  --border: 214.3 31.8% 91.4%;
+}
+
+html.dark {
+  color-scheme: dark;
+  --background: 222.2 47.4% 8%;
+  --foreground: 210 40% 96%;
+  --muted: 217.2 32.6% 16%;
+  --muted-foreground: 215 20.2% 66%;
+  --accent: 199 89% 48%;
+  --accent-foreground: 0 0% 100%;
+  --border: 217.2 32.6% 20%;
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+/* Clean dark mode surface overrides so every card/table adapts cohesively */
+html.dark header {
+  background-color: rgba(15, 23, 42, 0.92);
+}
+
+html.dark .bg-white,
+html.dark .bg-white\/95 {
+  background-color: rgb(15, 23, 42);
+}
+
+html.dark .bg-slate-50,
+html.dark .bg-slate-50\/70,
+html.dark .bg-slate-50\/60,
+html.dark .bg-slate-50\/40 {
+  background-color: rgba(30, 41, 59, 0.65);
+}
+
+html.dark .text-slate-900,
+html.dark .text-slate-800 {
+  color: rgb(241, 245, 249);
+}
+
+html.dark .text-slate-700,
+html.dark .text-slate-600 {
+  color: rgb(203, 213, 225);
+}
+
+html.dark .bg-sky-50\/40 {
+  background-color: rgba(12, 74, 110, 0.25);
+}
+
+html.dark .bg-emerald-50\/30,
+html.dark .bg-emerald-50\/25 {
+  background-color: rgba(6, 78, 59, 0.22);
+}
+
+html.dark .bg-amber-50\/50,
+html.dark .bg-amber-50\/30,
+html.dark .bg-amber-50\/60 {
+  background-color: rgba(120, 53, 15, 0.24);
+}
+
+html.dark .bg-rose-50\/40,
+html.dark .bg-rose-50\/70 {
+  background-color: rgba(136, 19, 55, 0.24);
+}
+
+html.dark input,
+html.dark select {
+  background-color: rgb(30, 41, 59);
+  color: rgb(241, 245, 249);
+}
+
+html.dark table tbody {
+  background-color: rgb(15, 23, 42);
+}
+
+html.dark table tbody tr:hover {
+  background-color: rgba(30, 41, 59, 0.7);
+}
+
+@keyframes surface-enter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes surface-update-pulse {
+  0% {
+    box-shadow: 0 0 0 2px rgba(14, 165, 233, 0.38);
+  }
+  100% {
+    box-shadow: 0 0 0 6px rgba(14, 165, 233, 0);
+  }
+}
+
+.a2ui-node-enter {
+  animation: surface-enter 320ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.a2ui-node-pulse {
+  animation: surface-update-pulse 750ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .a2ui-node-enter,
+  .a2ui-node-pulse {
+    animation: none;
+  }
+}

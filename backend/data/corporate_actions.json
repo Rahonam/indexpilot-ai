@@ -1,0 +1,47 @@
+{
+  "corporate_actions": [
+    {
+      "id": "ca-reliance-split-2for1",
+      "index_id": "apex-india-largecap-30",
+      "type": "stock_split",
+      "title": "RELIANCE 2-for-1 Stock Split",
+      "description": "Hypothetical 2-for-1 split: price halves and float share count doubles. Free-float market cap and index divisor remain strictly unchanged.",
+      "effective_date": "2026-12-28",
+      "ticker": "RELIANCE",
+      "ratio_new": 2.0,
+      "ratio_old": 1.0
+    },
+    {
+      "id": "ca-icici-kotak-merger",
+      "index_id": "apex-india-largecap-30",
+      "type": "merger",
+      "title": "ICICIBANK Absorbs KOTAKBANK (Share-Swap Merger)",
+      "description": "Hypothetical merger where KOTAKBANK leaves the index and ICICIBANK issues new float shares representing 85% of KOTAKBANK's market value; divisor adjusts to preserve index continuity.",
+      "effective_date": "2027-01-04",
+      "ticker": "ICICIBANK",
+      "target_ticker": "KOTAKBANK",
+      "replacement_share_ratio": 0.85
+    },
+    {
+      "id": "ca-tcs-special-dividend",
+      "index_id": "apex-india-largecap-30",
+      "type": "special_dividend",
+      "title": "TCS \u20b9120/share Special Dividend",
+      "description": "Hypothetical extraordinary cash distribution reducing TCS ex-date price by \u20b9120/share; divisor drops so the price-return index level stays continuous.",
+      "effective_date": "2027-01-11",
+      "ticker": "TCS",
+      "dividend_per_share": 120.0
+    },
+    {
+      "id": "ca-infy-bonus-1for1",
+      "index_id": "thematic-tech-15",
+      "type": "bonus_issue",
+      "title": "INFY 1-for-1 Bonus Issue",
+      "description": "Hypothetical 1:1 bonus issue doubling float shares and halving ex-bonus price. Index market cap and divisor are unchanged.",
+      "effective_date": "2027-01-15",
+      "ticker": "INFY",
+      "ratio_new": 1.0,
+      "ratio_old": 1.0
+    }
+  ]
+}
